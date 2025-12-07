@@ -1,0 +1,4 @@
+baseURL = 'https://FerBlazt.github.io/'
+languageCode = 'en-us'
+title = 'Roko Olšausko naujas Hugo puslapis'
+theme = "PaperMod"
