@@ -1,4 +1,24 @@
-baseURL = 'https://FerBlazt.github.io/'
+baseURL = 'https://ferblazt.github.io/'
 languageCode = 'en-us'
 title = 'Roko Olšausko naujas Hugo puslapis'
 theme = "PaperMod"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[menu]
+  [[menu.main]]
+    name = "Pirmas"
+    url = "/posts/pirmas/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Apie"
+    url = "/apie/"
+    weight = 2
+	
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
